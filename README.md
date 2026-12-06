@@ -1,5 +1,5 @@
 <h1 align="center">
-   Data Analytics Group 4 ✴︎
+   Data Analytics
 </h1>
 
 <h2 align="center" style="margin-bottom: 5px;">
